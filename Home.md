@@ -1,0 +1,23 @@
+# Tips and Tricks for using Golang in competitive programming  and problem solving .
+I'll list here some of tips for using golang in programming contest in good way.
+
+***
+### Input and Output 
+You can use the builtin function in "fmt" to read from the user and print .
+for input:
+
+``
+var n int 
+fmt.Scanf("%d" , &n)
+``
+
+for ouput:
+
+``
+fmt.Printf("%d" , n)
+``
+
+***
+
+
+

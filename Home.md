@@ -18,6 +18,16 @@ fmt.Printf("%d" , n)
 ``
 
 ***
+### Casting
 
+``
+var x float64
+``
 
+``
+x = 5.1
+``
 
+``
+y := int(x) // y is 5 now
+``

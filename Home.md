@@ -8,6 +8,7 @@ for input:
 
 ``
 var n int 
+
 fmt.Scanf("%d" , &n)
 ``
 

@@ -35,3 +35,16 @@ y := int(x) // y is 5 now
 ``
 
 ***
+# Scanning array
+```
+	buf := bufio.NewReader(os.Stdin)
+
+	var n int
+	fmt.Fscanf(buf, "%d\n", &n)
+
+	mat := make([]int,n)
+	for i:=0;i < n;i++{
+		fmt.Fscanf(buf, "%d", &mat[i])
+	}
+	fmt.Fscanf(buf, "\n")
+```

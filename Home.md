@@ -37,14 +37,8 @@ y := int(x) // y is 5 now
 ***
 # Scanning array
 ```
-	buf := bufio.NewReader(os.Stdin)
-
-	var n int
-	fmt.Fscanf(buf, "%d\n", &n)
-
-	mat := make([]int,n)
-	for i:=0;i < n;i++{
-		fmt.Fscanf(buf, "%d", &mat[i])
+        arr := make([]int, n)
+	for i := range arr {
+		fmt.Scan(&arr[i])
 	}
-	fmt.Fscanf(buf, "\n")
 ```
